@@ -1,0 +1,101 @@
+challenge1a
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+Reprojection Error: 0.52px
+
+Intrinsics: 
+[[812.4716 -16.2057 382.3038]
+ [  0.     807.7336 270.674 ]
+ [  0.       0.       1.    ]]
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+
+challenge1b
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+Mean error on inliers: 0.35px
+Number of inliers: 152
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+
+challenge1c
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+
+pointcloud1
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+
+challenge2a
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+running bilateral filter on grayscale image with (diameter=15, sigma_s=5, sigma_b=0.1))
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+
+challenge2b
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+running bilateral filter on depth map with (diameter=15, sigma_s=5, sigma_b=0.02))
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+
+pointcloud2
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+
+challenge3a
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+
+challenge3b
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+Frame 1 / 19...
+Frame 2 / 19...
+Frame 3 / 19...
+Frame 4 / 19...
+Frame 5 / 19...
+Frame 6 / 19...
+Frame 7 / 19...
+Frame 8 / 19...
+Frame 9 / 19...
+Frame 10 / 19...
+Frame 11 / 19...
+Frame 12 / 19...
+Frame 13 / 19...
+Frame 14 / 19...
+Frame 15 / 19...
+Frame 16 / 19...
+Frame 17 / 19...
+Frame 18 / 19...
+Frame 19 / 19...
+'stty' is not recognized as an internal or external command,
+operable program or batch file.
+==============================
+

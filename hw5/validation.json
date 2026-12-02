@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "checks": [
+    "projection DLT and RMS error on a known synthetic camera",
+    "rank-2 normalized fundamental matrix, epiline convention, Nx1 errors, exact essential transform, and RANSAC with outliers",
+    "exact NCC formula, dense row/column ordering, every-8-pixel left sampling, full-resolution right search, and skipped/background zeros",
+    "bilateral normalization, constant preservation, sharp-step preservation, and agreement with direct equation",
+    "Lucas-Kanade x/y ordering and subpixel direction/magnitude, zero motion, and aperture/flat-region stability",
+    "11 original signatures/docstrings preserved, no added functions or forbidden library calls, unchanged runner/helpers"
+  ],
+  "calibration_rms_pixels": 0.518107954593032,
+  "synthetic_flow_expected": [
+    0.3,
+    -0.2
+  ],
+  "synthetic_flow_recovered_median": [
+    0.29932309244270183,
+    -0.19943410754886076
+  ],
+  "depth_noisy_mae_meters": 0.005614262090440838,
+  "depth_bilateral_mae_meters": 0.001014294151936697,
+  "stereo_inliers": 152,
+  "stereo_retained_depth_points": 2546,
+  "traffic_frames": 19,
+  "full_runner": "All 9 stages passed with noninteractive plot display callbacks; unchanged starter files",
+  "result_files": [
+    "K.npy",
+    "challenge1b.npz",
+    "challenge1c.npz",
+    "challenge1c.png",
+    "challenge2a.png",
+    "challenge2b.npz",
+    "challenge2b.png",
+    "pointcloud1.png",
+    "pointcloud2.png",
+    "rubic.png",
+    "traffic.gif"
+  ]
+}
